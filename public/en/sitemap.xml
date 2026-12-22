@@ -84,26 +84,26 @@
     <lastmod>2025-01-20T11:10:54+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/categories/music/"
+                hreflang="fr"
+                href="/fr/categories/music/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/categories/music/"
+                hreflang="en"
+                href="/en/categories/music/"
                 />
   </url><url>
     <loc>/en/posts/thf-radio-shows/</loc>
     <lastmod>2025-01-20T11:10:54+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/posts/thf-radio-shows/"
+                hreflang="fr"
+                href="/fr/posts/thf-radio-shows/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/posts/thf-radio-shows/"
+                hreflang="en"
+                href="/en/posts/thf-radio-shows/"
                 />
   </url><url>
     <loc>/en/posts/rs-radio-shows/</loc>
@@ -214,13 +214,13 @@
     <loc>/en/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/tags/"
+                hreflang="en"
+                href="/en/tags/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
+                hreflang="fr"
+                href="/fr/tags/"
                 />
   </url><url>
     <loc>/en/posts/about/</loc>

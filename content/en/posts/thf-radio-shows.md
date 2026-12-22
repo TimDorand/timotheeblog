@@ -5,11 +5,11 @@ date: 2025-01-20T11:10:54+01:00
 draft: false
 categories: Music
 newTab: true
+soundcloudPlayer: true
 ShowToc: true
-TocOpen: true
 ---
 
-In ‘The Concave Side of the Spoon’ residency, I explore the rhythms and percussion of traditional music and its influence on contemporary music. It's like looking at the reflection of the spoon and seing our world in reverse, taking a step back form the music I play, leading me to a different approach to music.
+In ‘The Concave Side of the Spoon’ residency, I explore the rhythms and percussion of traditional music and its influence on contemporary music. It's like looking at the reflection of the spoon and seeing our world in reverse, taking a step back from the music I play, leading me to a different approach to music.
 
 https://www.thfradio.de/en/shows/concave-side
 
@@ -17,11 +17,9 @@ THF Radio is a community radio broadcasting from the former Tempelhof Airport in
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1982756824&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/thfradio" title="THF Radio" target="_blank" style="color: #cccccc; text-decoration: none;">THF Radio</a> · <a href="https://soundcloud.com/thfradio/sets/the-concave-side-of-the-spoon" title="The Concave Side Of The Spoon w/ Jan Astasia" target="_blank" style="color: #cccccc; text-decoration: none;">The Concave Side Of The Spoon w/ Jan Astasia</a></div>
 
-## Episodes description
-
 Order from the most recent to the oldest.
 
-### Dub, Ambient & Experimental w/ Marius - December 13th 2026
+## Dub, Ambient & Experimental w/ Marius - December 13th 2026
 
 https://soundcloud.com/thfradio/the-concave-side-w-marius
 
@@ -70,11 +68,11 @@ Tracklist (not in the correct order):
 
 </details>
 
-### Slow Jazz & Dub - September 20th 2026
+## Slow Jazz & Dub - September 20th 2026
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-1
 
-This episode explores slow Jazz and its relation with Dub music. How do both influence each other?
+This episode explores slow Jazz and its relation with Dub music. How do they influence each other?
 
 <details>
 <summary>Tracklist & notes</summary>
@@ -125,11 +123,11 @@ Sardinian producer reviving traditional folk music through dub and electronic pr
 
 </details>
 
-### 1980's RnB and Europop and their Dub Version
+## 1980's RnB and Europop and their Dub Versions - August 23rd 2026
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-80-s-rnb-23-08-26
 
-This episodes explores Europop and Rnb from the 1980's and focusing on the groovy instrumental versions. Some are slowed down, some still have some vocals, some have a hip-hop vibe, but mostly they are great music productions!
+This episode explores Europop and RnB from the 1980's, focusing on the groovy instrumental versions. Some are slowed down, some still have some vocals, some have a hip-hop vibe, but mostly they are great music productions!
 
 <details>
 <summary>Tracklist & notes</summary>
@@ -153,7 +151,7 @@ Tracklist:
 
 </details>
 
-### Bonus Beats, Dusty Grooves & Global Hip-Hop - June 28th 2026
+## Bonus Beats, Dusty Grooves & Global Hip-Hop - June 28th 2026
 
 [The Concave Side Of The Spoon w/ Jan Astasia (hip hop instrumental)](https://soundcloud.com/thfradio/the-concave-side-hip-hop?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -221,7 +219,7 @@ Brazilian rapper associated with São Paulo's hip-hop tradition. **Rap O Som da 
 
 </details>
 
-### Australian Downtempo - May 31st 2026
+## Australian Downtempo - May 31st 2026
 
 [The Concave Side Of The Spoon w/ Jan Astasia (Australian downtempo)](https://soundcloud.com/thfradio/the-concave-side-australia?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -291,7 +289,7 @@ Amsterdam-based duo creating haunting, cinematic soundscapes.
 
 </details>
 
-### Mauritius Music with Ash - May 3rd 2026
+## Mauritius Music with Ash - May 3rd 2026
 
 [The Concave Side Of The Spoon w/ Ash (Sega)](https://soundcloud.com/thfradio/the-concave-side-ash-mauritius?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -386,7 +384,7 @@ _Reklam inn fini_ is a viral modern Séga track using witty lyrics to critique c
 
 </details>
 
-### Krautrock avec Ryan Balmer - 5 avril 2026
+## Krautrock with Ryan Balmer - April 5th 2026
 
 [The Concave Side Of The Spoon w/ Ryan Balmer (Krautrock)](https://soundcloud.com/thfradio/concave-side-krautrock?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -420,9 +418,9 @@ Title - Artist name (not the exact order)
 
 </details>
 
-### Honky Tonk, country and blues music with Cameron Worsley - February 8th 2026
+## Honky Tonk, country and blues music with Cameron Worsley - February 8th 2026
 
-In this episode, Cameron Worsley and I explore the roots of Country music, the Honk Tonk music and its history. We aslo played and explore the other side of the history by playing some blues music. Hop-on to this chronological and brilliant story, with little anectodes along the way!
+In this episode, Cameron Worsley and I explore the roots of Country music, Honky Tonk music and its history. We also explore the other side of that history by playing some blues music. Hop on to this chronological and brilliant story, with little anecdotes along the way!
 
 [The Concave Side Of The Spoon w/ Jan Astasia & Cameron Worsley // 08.02.26 ](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon)
 
@@ -467,10 +465,10 @@ In this episode, Cameron Worsley and I explore the roots of Country music, the H
 
 </details>
 
-### Avant-Garde Jazz from Chicago to Contemporary Jazz - January 11th 2026
+## Avant-Garde Jazz from Chicago to Contemporary Jazz - January 11th 2026
 
-In this episode I dive into the amazing world of Jazz and avant-garde jazz born in Chicago. In this movement, the artists are improvising and playing with free jazz ideas and experiment with it. What I really like about the artists I featured, is the use of electronic sounds or very specific rythms and drums technique, sounding like smooth jazz, very pleasing to listen to.
-In the last part, I'm playing more recent jazz and electronic releases (2025), showing how it got influenced by their ancestors.
+In this episode I dive into the amazing world of Jazz and avant-garde jazz born in Chicago. In this movement, the artists are improvising and playing and experimenting with free jazz ideas. What I really like about the artists I featured is the use of electronic sounds or very specific rhythms and drum techniques, sounding like smooth jazz, very pleasing to listen to.
+In the last part, I'm playing more recent jazz and electronic releases (2025), showing how it was influenced by its predecessors.
 
 [The Concave Side Of The Spoon w/ Jan Astasia // 11.01.26](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-110126?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -500,9 +498,9 @@ In the last part, I'm playing more recent jazz and electronic releases (2025), s
 
 </details>
 
-### Funk & electronic music - December 15th 2025
+## Funk & electronic music - December 15th 2025
 
-Lydon Lewis & I (Jan Astasia) are exploring "traditionnal" Funk music and how the rhythmic section inspired modern electronic music.
+Lyndon Lewis & I (Jan Astasia) are exploring "traditional" Funk music and how the rhythmic section inspired modern electronic music.
 
 [The Concave Side Of The Spoon w/ Jan Astasia & Lyndon Lewis // 15.12.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-lyndon-lewis-151225?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -526,7 +524,7 @@ Lydon Lewis & I (Jan Astasia) are exploring "traditionnal" Funk music and how th
 
 </details>
 
-### Slow House from the early 2000 - November 16st 2025
+## Slow House from the early 2000 - November 16th 2025
 
 This episode explores the slow & balearic house music from the early 2000s.
 
@@ -639,7 +637,7 @@ Started as a DJ team in 1995 and moved on to production in 1996. In 1998, they f
 
 </details>
 
-### Experimental Percussion & Slow Beats/Trance – September 21st 2025
+## Experimental Percussion & Slow Beats/Trance – September 21st 2025
 
 This episode explores experimental percussion and slow, trance-inducing beats, focusing on down-tempo grooves. Expect dreamy dub atmospheres, tape hiss, and hypnotic rhythms.
 
@@ -688,7 +686,7 @@ This episode explores experimental percussion and slow, trance-inducing beats, f
 
 </details>
 
-### Dub Roots to Dub Techno with Raphael – August 19th 2025
+## Dub Roots to Dub Techno with Raphael – August 19th 2025
 
 A journey from the roots of dub to the deep, hypnotic sounds of dub techno, featuring a special guest mix by Raphael.
 
@@ -737,7 +735,7 @@ A journey from the roots of dub to the deep, hypnotic sounds of dub techno, feat
 
 </details>
 
-### African Drums & Congo Rhythms – June 25th 2025 (with Davy)
+## African Drums & Congo Rhythms – June 25th 2025 (with Davy)
 
 This special episode with Davy is a journey through the history, geography, and influence of African drums, focusing on the Congo region and its musical diaspora.
 
@@ -797,9 +795,9 @@ This show is a celebration of the Congo’s deep rhythmic heritage, its influenc
 
 </details>
 
-### Brazilian drums - June 1st 2025
+## Brazilian drums - June 1st 2025
 
-Today’s episode explores Brazilian music, from the 50s to present, from Sao Paulo, Rio de Janeiro, Recife, Santa Catarina and multiple genre from Samba, Jazz, Bossa Nova, Funk, Rock, MPB (Música popular brasileira) to different movements like Manguebeat movement or Clube de Esquina movement.
+Today’s episode explores Brazilian music, from the 50s to present, from Sao Paulo, Rio de Janeiro, Recife, Santa Catarina and multiple genres from Samba, Jazz, Bossa Nova, Funk, Rock, MPB (Música popular brasileira) to different movements like Manguebeat movement or Clube de Esquina movement.
 Cameron Worsley is joining me for this exciting trip around drums and percussions.
 
 [The Concave Side Of The Spoon w/ Jan Astasia & Cameron Worsley // 01.06.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-cameron-worsley-010625?in=thfradio/sets/the-concave-side-of-the-spoon)
@@ -828,10 +826,10 @@ Cameron Worsley is joining me for this exciting trip around drums and percussion
 
 </details>
 
-### Sacred Drums & Percussions - May 4th 2025
+## Sacred Drums & Percussions - May 4th 2025
 
 Today's episode explores sacred drums and percussions from various traditions. We'll listen to spiritual and meditative pieces featuring artists like Gabrielle Roth & The Mirrors, Hearn Gadbois, and others who blend traditional percussion with contemporary expressions.
-They all inspire me because of the energy of their music. I'm really passionnate about how the simple rhythms can really create this groove and make you dance.
+They all inspire me because of the energy of their music. I'm really passionate about how the simple rhythms can really create this groove and make you dance.
 Here's a brief introduction to the artists featured in this selection.
 
 [The Concave Side Of The Spoon w/ Jan Astasia // 04.05.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-040525?in=thfradio/sets/the-concave-side-of-the-spoon)
@@ -876,13 +874,13 @@ Here's a brief introduction to the artists featured in this selection.
 
 </details>
 
-### Jazz & Drum&Bass - April 6th 2025
+## Jazz & Drum&Bass - April 6th 2025
 
-In this residency, I explore the rhythms and percussion of traditional music and its influence on contemporary music. It's like looking at the reflection of a spoon and seeing our world in reverse, taking a step back form the music I play, leading me to a different approach to music.
+In this residency, I explore the rhythms and percussion of traditional music and its influence on contemporary music. It's like looking at the reflection of a spoon and seeing our world in reverse, taking a step back from the music I play, leading me to a different approach to music.
 
 In today's episode, we'll dive into Jazz music and its extraordinary drumming section.
 
-We will first have a look a jazz pioneers like Art Blakey, Louie Bellson, Gene Krupa, Clifford Brown, Buddie Rich and modern jazzman like Medeksi, Martin and Wood.
+We will first have a look at jazz pioneers like Art Blakey, Louie Bellson, Gene Krupa, Clifford Brown, Buddy Rich and modern jazzmen like Medeski, Martin and Wood.
 
 In the second part of the show, we'll explore how it influenced the Drum and Bass of Ornette Hawkins, Amon Tobin, Earl Grey, Calibre and many more.
 
@@ -931,10 +929,10 @@ In the second part of the show, we'll explore how it influenced the Drum and Bas
 
 </details>
 
-### Dub & Carnaval Music - March 9th 2025
+## Dub & Carnival Music - March 9th 2025
 
-Today's episode is inspired by the carnaval season and the percussions of Brazil and Guadeloupe.
-We'll start by exploring percussions in Dub and experimental music, and willl then journey into the interesting world of Mulsimgauze, percussionnist from Martinique Jonaz Joslen, a carnaval group "à Po" from Guadeloupe "Klé la", and a Julio "Chocolate" Algendones a Peruvian percusionnist.
+Today's episode is inspired by the carnival season and the percussions of Brazil and Guadeloupe.
+We'll start by exploring percussions in Dub and experimental music, and will then journey into the interesting world of Muslimgauze, percussionist from Martinique Jonaz Joslen, an "à Po" carnival group from Guadeloupe "Klé la", and Julio "Chocolate" Algendones, a Peruvian percussionist.
 
 [The Concave Side Of The Spoon w/ Jan Astasia // 09.03.25](https://soundcloud.com/thfradio/the-concave-side-the-spoon-w-jan-astasia-090325?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -948,8 +946,8 @@ A brief description of the artists played in this mix:
 - Woob: is the stage name of Paul Frankland, an English composer, musician and filmmaker who started recording in the early 1990s. Woob's albums combine elements of ambient, downtempo and space music, with samples from field recordings. Frankland has also recorded under the names of Journeyman and Max & Harvey.
 - Adham Shaikh is a composer, record producer and sound designer living near Nelson, British Columbia. The 21st-century rituals of dance and chill-out have drawn Shaikh to explore the trance phenomenon that these different expressions of music create and allow. Over the years, Shaikh has worked with musicians playing musical instruments from India; Bali, Indonesia; Africa; Scandinavia; Turkey; the United States; and Canada.
 - Muslimgauze was the main musical project of Bryn Jones (17 June 1961 – 14 January 1999), a British ethnic electronica and experimental musician who was influenced by conflicts and history in the Muslim world, often with an emphasis on the Israeli–Palestinian conflict. With dozens of albums released under the Muslimgauze name, Jones was prolific, but he never achieved mainstream success. His music has been described by one critic as "among the most startling and unique in the noise underground.
-- Jonaz Joslen: Martinique: sound designer, beatmaker composer and songwriter, also director of documentaries from french caribbean.
-- Klé La: Fervent contributeur de la culture guadeloupéenne, Klé La est ce que l'on appelle un Groupe a Po. Ces groupes à Po sont des groupes faisant partie du carnaval.
+- Jonaz Joslen: Martinique: sound designer, beatmaker composer and songwriter, also director of documentaries from French Caribbean.
+- Klé La: A devoted contributor to Guadeloupean culture, Klé La is what is known as an à Po group, one of the groups that take part in the carnival.
 - Nomine Andrew Ferguson (aka Nomine aka Outrage), began his career as a drum & bass DJ in 1995 under the name Rage.
 - Tino Corp. is a record label dedicated to curating unique beats and sounds that are not available from any other source.
 - Jah Wobble is an English bass guitarist and singer. He became known to a wider audience as the original bass player in Public Image Ltd (PiL) in the late 1970s ...
@@ -990,10 +988,10 @@ A brief description of the artists played in this mix:
 
 </details>
 
-### Salsa, Cumbia & Dancehall - February 9th 2025
+## Salsa, Cumbia & Dancehall - February 9th 2025
 
 We'll start with some artists from Jakarta and New Guinea, but also music from ancient ceremonies of Ghana.
-Then, we'll get into to the rhythms of salsa and cumbia, featuring percussionists from Cuba, Puerto Rico, Colombia and the US.
+Then, we'll get into the rhythms of salsa and cumbia, featuring percussionists from Cuba, Puerto Rico, Colombia and the US.
 Finally, we'll glide into the modern beats of electronic music from Miami, Zambia, and Paris.
 
 [The Concave Side Of The Spoon w/ Jan Astasia // 09.02.25](https://soundcloud.com/thfradio/the-concave-side-the-spoon-w-jan-astasia-090225?in=thfradio/sets/the-concave-side-of-the-spoon)
@@ -1031,11 +1029,10 @@ Finally, we'll glide into the modern beats of electronic music from Miami, Zambi
 | 26  | Mbui Mbui                                                              | Wagogo (Tanzania)                                                                                                                                                            |
 | 27  | Chalo gwe (Msaigwa)                                                    | Wagogo (Tanzania)                                                                                                                                                            |
 
+</details>
+
 [THF Presents: New Residents w/ Jan Astasia // 07.12.2024](https://soundcloud.com/thfradio/thf-presents-new-residents-w-jan-astasia-07122024?in=thfradio/sets/the-concave-side-of-the-spoon)
 
 ---
 
 I’m Jan Astasia, member of Radio Sofa, a web radio based in Paris. Let me present my new show on THF. I wanted to explore the music with percussion, play with tradition music and how they influence the electronic music of today.
-
-</details>
-

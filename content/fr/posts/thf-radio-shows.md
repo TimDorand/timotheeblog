@@ -1,17 +1,17 @@
 ---
-title: "THF Residency: The Concave Side of the Spoon"
+title: "Résidence THF : The Concave Side of the Spoon"
 description: "En 2025, je rejoins la radio THF pour une nouvelle résidence"
 date: 2025-01-20T11:10:54+01:00
 draft: false
 categories: Music
 newTab: true
+soundcloudPlayer: true
 ShowToc: true
-TocOpen: true
 ---
 
 Je suis Jan Astasia, membre de Radio Sofa, une webradio basée à Paris. Je vous présente ma nouvelle émission sur THF. Je voulais explorer la musique avec des percussions, jouer avec la musique traditionnelle et comment ils influencent la musique électronique d'aujourd'hui.
 
-Ma résidence "The Concave Side of the Spoon", Percussions Folk leur influences sur des musiques contemporaines expérimentales chez THF Radio.
+Ma résidence « The Concave Side of the Spoon » chez THF Radio : les percussions folk et leur influence sur les musiques contemporaines expérimentales.
 
 https://www.thfradio.de/en/shows/concave-side
 
@@ -19,11 +19,9 @@ THF Radio est une communauté radio qui émet depuis l'ancien aéroport Tempelho
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1982756824&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/thfradio" title="THF Radio" target="_blank" style="color: #cccccc; text-decoration: none;">THF Radio</a> · <a href="https://soundcloud.com/thfradio/sets/the-concave-side-of-the-spoon" title="The Concave Side Of The Spoon w/ Jan Astasia" target="_blank" style="color: #cccccc; text-decoration: none;">The Concave Side Of The Spoon w/ Jan Astasia</a></div>
 
-## Description des épisodes
-
 Les plus récents en premier.
 
-### Dub, Ambient et Expérimental avec Marius - 13 décembre 2026
+## Dub, Ambient et Expérimental avec Marius - 13 décembre 2026
 
 https://soundcloud.com/thfradio/the-concave-side-w-marius
 
@@ -72,7 +70,7 @@ Tracklist (pas dans le bon ordre) :
 
 </details>
 
-### Slow Jazz et Dub - 20 septembre 2026
+## Slow Jazz et Dub - 20 septembre 2026
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-1
 
@@ -127,7 +125,7 @@ Producteur sarde qui fait revivre la musique traditionnelle par le dub et la pro
 
 </details>
 
-### 1980's RnB, Europop et leur Dub Version
+## RnB et Europop des années 1980 et leurs versions dub - 23 août 2026
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-80-s-rnb-23-08-26
 
@@ -155,7 +153,7 @@ Tracklist:
 
 </details>
 
-### Hip hop & bonus beats from Japan to Brazil - 28 juin 2026
+## Bonus beats, grooves poussiéreux et hip-hop du monde - 28 juin 2026
 
 [The Concave Side Of The Spoon w/ Jan Astasia (hip hop instrumental)](https://soundcloud.com/thfradio/the-concave-side-hip-hop?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -223,7 +221,7 @@ Rappeur brésilien associé à la tradition hip-hop de São Paulo. **Rap O Som d
 
 </details>
 
-### Downtempo Australien – 31 mai 2026
+## Downtempo Australien – 31 mai 2026
 
 [The Concave Side Of The Spoon w/ Jan Astasia (Australian downtempo)](https://soundcloud.com/thfradio/the-concave-side-australia?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -293,7 +291,7 @@ Duo amstellodamois créant des paysages sonores hantés et cinématographiques.
 
 </details>
 
-### Musique mauricienne avec Ash – 3 mai 2026
+## Musique mauricienne avec Ash – 3 mai 2026
 
 [The Concave Side Of The Spoon w/ Ash (Sega)](https://soundcloud.com/thfradio/the-concave-side-ash-mauritius?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -387,16 +385,16 @@ _Reklam inn fini_ est un titre Séga moderne devenu viral, utilisant des paroles
 
 </details>
 
-### Krautrock avec Ryan Balmer - 5 avril 2026
+## Krautrock avec Ryan Balmer - 5 avril 2026
 
 [The Concave Side Of The Spoon w/ Ryan Balmer (Krautrock)](https://soundcloud.com/thfradio/concave-side-krautrock?in=thfradio/sets/the-concave-side-of-the-spoon)
 
-Dans cet épisode, Ryan Balmer (guide à Berlin) et moi explorons les début de la musique Krautrock dans une allemagne d'après-guerre. De l'ambient cosmique, aux kicks "motorik" ryhtmiques et hypnotiques de Neu! on a traversé les époques et découvert les musiques contemporaires qui en ont été influencées.
+Dans cet épisode, Ryan Balmer (guide à Berlin) et moi explorons les débuts du Krautrock dans l'Allemagne d'après-guerre. De l'ambient cosmique aux kicks « motorik » rythmiques et hypnotiques de Neu!, nous avons traversé les époques et découvert les musiques contemporaines qu'il a influencées.
 
 <details>
 <summary>Tracklist et notes</summary>
 
-Title - Artist name (not the exact order)
+Titre - Artiste (pas dans l'ordre exact)
 
 - Kraftwerk
 - Daydream - Ash Ra Tempel
@@ -421,7 +419,7 @@ Title - Artist name (not the exact order)
 
 </details>
 
-### Musique Honky Tonk, Country et Blues avec Cameron Worsley – 8 février 2026
+## Musique Honky Tonk, Country et Blues avec Cameron Worsley – 8 février 2026
 
 Dans cet épisode, Cameron Worsley et moi explorons les racines de la musique Country, du Honky Tonk et leur histoire. Nous avons également joué et découvert l'autre facette de cette histoire en écoutant du blues. Embarquez pour ce récit chronologique et brillant, agrémenté de petites anecdotes tout au long du chemin !
 
@@ -468,7 +466,7 @@ Dans cet épisode, Cameron Worsley et moi explorons les racines de la musique Co
 
 </details>
 
-### Avant-Garde Jazz de Chicago au jazz contemporain - 11 janvier 2026
+## Avant-Garde Jazz de Chicago au jazz contemporain - 11 janvier 2026
 
 Dans cet épisode, je plonge dans l'univers fascinant du jazz et du jazz d'avant‑garde né à Chicago. Dans ce mouvement, les artistes improvisent et explorent les idées du free jazz. Ce que j'apprécie chez les artistes présentés, c'est l'utilisation de sons électroniques ou de rythmes et techniques de batterie très spécifiques, parfois proches du smooth jazz, très agréables à l'écoute. Dans la dernière partie, je diffuse des sorties jazz et électroniques plus récentes (2025), montrant comment elles ont été influencées par leurs aînés.
 
@@ -498,7 +496,7 @@ Dans cet épisode, je plonge dans l'univers fascinant du jazz et du jazz d'avant
 
 </details>
 
-### Funk & musique électronique - 15 décembre 2025
+## Funk & musique électronique - 15 décembre 2025
 
 Lydon Lewis et moi (Jan Astasia) explorons le funk « traditionnel » et la manière dont la section rythmique a inspiré la musique électronique moderne.
 
@@ -522,9 +520,9 @@ Lydon Lewis et moi (Jan Astasia) explorons le funk « traditionnel » et la mani
 
 </details>
 
-### Slow House from the early 2000 - November 16st 2025
+## Slow house du début des années 2000 - 16 novembre 2025
 
-This episode explores the slow & balearic house music from the early 2000s.
+Cet épisode explore la house lente et baléarique du début des années 2000.
 
 [25_11_16 The Concave Side Of The Spoon w Jan Astasia & Louis Cottin 16.11.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-louis-cottin-161125?in=thfradio/sets/the-concave-side-of-the-spoon)
 
@@ -537,7 +535,7 @@ This episode explores the slow & balearic house music from the early 2000s.
 
 - Mr Fingers (Larry Heard) - Can you Feel it
 
-**Balearic phase, 110bpm**
+**Phase baléarique, 110 bpm**
 
 - Groove Armada - Dusk You & Me
 - Bullitnuts - Because It Does
@@ -547,7 +545,7 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Ski Oakenfull - Fifths (Jazzanova 6 Sickth mix)
 - DJ Mehdi - Busy Being Born
 
-**Funk inspiration & House music**
+**Inspiration funk et house music**
 
 - Everyday people - I Can't Sleep (GGF Don Mix)
 - Nitin Sawhney - Eastern Eyes
@@ -555,13 +553,13 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Swirl People - Call Bert
 - Brett Johnson & Dave Barker - It Was You (Brett's Space Dub)
 
-**Hip-hop inspiration**
+**Inspiration hip-hop**
 
 - 4E (Khan Of Finland) - Don't Fuck With Nails
 - Ian Pooley Feat. Marcos Valle - Sentimento
 - MF DOOM - Saffron (instrumental for Doomsday)
 
-**Dance groove and disco inspiration - 120bpm**
+**Groove dance et inspiration disco - 120 bpm**
 
 - Hi Mount & Man-Dee - Impresionante
 - Africanism & DJ Gregory - Block Party
@@ -574,74 +572,76 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Central - Livet
 - Kimara Lovelace - Misery (Lil Louis Extended Club & Harmony Mix)
 
-**Featured artists**
+**Artistes à l'honneur**
 
 **Phil Asher as Restless Soul and Phlash 3000**
-Phil Asher (British DJ, producer, label owner. Born: 1966 in London, England, UK. Died: 22 January 2021 in Brighton, England, UK (aged 55).) & Luke McCarty are the founding members of the Restless Soul production team, which also incorporates producers Modaji (Laws Of Motion label), Taxi Driver (Estereo label), Dalvin August Jnr. and Roy Marsh.
-They also run a label under the same name, Restless Soul.
+Phil Asher (DJ, producteur et patron de label britannique, né en 1966 à Londres, mort le 22 janvier 2021 à Brighton à l'âge de 55 ans) et Luke McCarty sont les membres fondateurs de l'équipe de production Restless Soul, qui réunit aussi les producteurs Modaji (label Laws Of Motion), Taxi Driver (label Estereo), Dalvin August Jnr. et Roy Marsh.
+Ils dirigent également un label du même nom, Restless Soul.
 
 **Everyday People (GGF Don Remix)**
 Kaidi Tatham
-British multi-instrumentalist, producer/remixer, DJ, and artist.
-Once nicknamed the 'Herbie Hancock of the UK' by DJ Benji B due to his keyboards prowess, Tatham is a true innovator and virtuoso in sound production, as one of the original creators of the West London broken beat sound.
+Multi-instrumentiste, producteur, remixeur, DJ et artiste britannique.
+Surnommé un temps le « Herbie Hancock britannique » par le DJ Benji B pour sa virtuosité aux claviers, Tatham est un véritable innovateur de la production et l'un des créateurs originels du son broken beat de l'ouest londonien.
 Orin Walters, Paul Dolby
 
 **Nathan Haines**
-Saxophone player, born in Auckland, New Zealand on 18 January 1972.
-Part of a renowned jazz family (his father is bassist Kevin Haines and his brother is guitarist Joel Haines), Nathan started his music career in his late teens and early twenties, with Jazz Committee and Freebass (8), before forming his own band, which eventually became The Enforcers (2).
-Signing to Huh Records, his debut solo album Shift Left (1995) is the biggest selling New Zealand-recorded jazz album of all time, released globally on Verve Records.
-In 1995, Haines went to NYC and then to London, where he worked as a live musician and session player, including performing alongside DJ Paul "Trouble" Anderson at his Loft residency.
-He also began DJing, along with recording drum'n'bass for the Metalheadz label, before signing to Chillifunk Records where he made two albums with producer Phil Asher; his first release with Phil was After Ours.
-Nathan returned to New Zealand in the early 2000s.
+Saxophoniste né à Auckland, en Nouvelle-Zélande, le 18 janvier 1972.
+Issu d'une famille de jazz renommée (son père est le bassiste Kevin Haines et son frère le guitariste Joel Haines), Nathan commence sa carrière à la fin de l'adolescence avec Jazz Committee et Freebass, avant de former son propre groupe, devenu The Enforcers.
+Signé chez Huh Records, il publie son premier album solo, Shift Left (1995), l'album de jazz enregistré en Nouvelle-Zélande le plus vendu de tous les temps, distribué dans le monde par Verve Records.
+En 1995, Haines part à New York puis à Londres, où il travaille comme musicien de scène et de studio, jouant notamment aux côtés du DJ Paul « Trouble » Anderson lors de sa résidence au Loft.
+Il se met aussi au DJing et enregistre de la drum'n'bass pour le label Metalheadz, avant de signer chez Chillifunk Records, où il réalise deux albums avec le producteur Phil Asher. Leur première sortie commune est After Ours.
+Nathan rentre en Nouvelle-Zélande au début des années 2000.
 
 **Khan (Khan of Finland, 4E, Khan)**
-Artist: Can Oral (also known as Khan). Origin of Name: The artist's apartment number, 4E, in the East Village, NYC
-History: He started using the alias in the 1990s while producing music in New York and it's often used for his downtempo and electro material.
-Born in Frankfurt am Main to a Finnish mother and Turkish father, he was raised in Germany and now lives in Berlin. From 1992 to 2002 he lived in New York City and was the owner of the Temple Records shop in the East Village and the associated label, Temple Records N.Y.C. Inc. In 2008 he founded the I'm Single record label. He is the brother of Cem Oral.
-Tracks
+Artiste : Can Oral (alias Khan). Origine du nom : le numéro d'appartement de l'artiste, 4E, dans l'East Village à New York.  
+Il adopte cet alias dans les années 1990 à New York et l'utilise souvent pour ses morceaux downtempo et electro.  
+Né à Francfort-sur-le-Main d'une mère finlandaise et d'un père turc, il a grandi en Allemagne et vit aujourd'hui à Berlin. De 1992 à 2002, il a vécu à New York, où il tenait le disquaire Temple Records dans l'East Village et le label associé, Temple Records N.Y.C. Inc. En 2008, il fonde le label I'm Single. Il est le frère de Cem Oral.
+Morceaux
 Give me more
 Don't fuck with nails
 Khan - Somnambulist (Dr. Caligari)
 
 **Ian Pooley**
-Ian Pooley (born Ian Pinnekamp, 1973) is a German DJ and record producer known for his distinctive house and tech-house sound, often infused with Brazilian influences. Active since the early days of house music in Europe, he has consistently shaped the underground scene with authentic, genre-spanning productions that incorporate elements of jazz, soul, and Krautrock.
-Pooley grew up immersed in music, inspired by Chicago and Detroit sounds, which set him apart from his peers. His acclaimed albums Meridian and Since Then are considered milestones in house music. He is among the few artists to remix Daft Punk and receive a remix in return. Over the years, he has released numerous tracks and remixes on influential labels, while primarily working through his own imprint, Pooledmusic.
-His artistry is marked by subtlety and precision, evident in projects like his Silvershower alias, which explored deep and minimal techno. As a respected DJ, Pooley has performed worldwide at major clubs and festivals, blending classics with fresh tracks in dynamic sets. After 17 years, he is preparing to launch a new live show, offering another glimpse into his evolving musical world.
+Ian Pooley (né Ian Pinnekamp en 1973) est un DJ et producteur allemand connu pour son style house et tech-house reconnaissable, souvent teinté d'influences brésiliennes. Actif depuis les débuts de la house en Europe, il a façonné la scène underground avec des productions qui mêlent jazz, soul et Krautrock.
+Pooley a grandi dans la musique, inspiré par les sons de Chicago et de Detroit, ce qui le distinguait de ses pairs. Ses albums Meridian et Since Then sont considérés comme des jalons de la house. Il est l'un des rares artistes à avoir remixé Daft Punk et à avoir été remixé par eux. Il a sorti de nombreux titres et remixes sur des labels influents, tout en travaillant surtout avec son propre label, Pooledmusic.
+Son art se distingue par sa subtilité et sa précision, comme le montre son alias Silvershower, qui explore une techno profonde et minimale. DJ respecté, Pooley a joué dans les plus grands clubs et festivals du monde, mêlant classiques et nouveautés. Après 17 ans, il prépare un nouveau live.
 
 **DJ Gregory**
-Real name: Grégory Darsa. alias Point G
-Style: Unusual within French house—never fully fitting into French Touch, deep house, Latin, Afro, or UK Funky, yet influential in all.
-Background: Started in Paris in the 90s, influenced by New York house, and became a key figure in the French Touch scene.
-He is an “accidental hero” of house, respected across scenes but never confined to one.
-His work on UK Funky (e.g., “Don’t Panic”) and collaborations with artists from various backgrounds highlight his versatility.
+Vrai nom : Grégory Darsa, alias Point G.  
+Style : atypique dans la house française, jamais entièrement rattaché à la French Touch, à la deep house, au latin, à l'afro ou à l'UK Funky, mais influent partout.  
+Parcours : débuts à Paris dans les années 90, influencé par la house new-yorkaise, il devient une figure clé de la French Touch.  
+C'est un « héros accidentel » de la house, respecté sur toutes les scènes sans jamais se limiter à une seule.  
+Son travail sur l'UK Funky (par exemple « Don't Panic ») et ses collaborations avec des artistes d'horizons variés témoignent de sa polyvalence.
 
 **DJ Mehdi**
-DJ Mehdi (Mehdi Favéris-Essadi) was a pivotal figure in the French electronic music scene, known for his innovative production, eclectic taste, and role in shaping the global sound of French house and hip-hop. He was part of the Ed Banger Records collective and worked closely with artists like Justice, Cassius, and Daft Punk. Tragically, he passed away in 2011, but his influence endures.
-Started as a hip-hop DJ and producer, working with 113, Oxmo Puccino, and others.
-Produced beats for Kanye West, Jay-Z, and Nas, bridging French and American hip-hop.French Touch & Ed Banger Records Co-founded Ed Banger with Pedro Winter (Busy P). Produced and co-wrote tracks for Justice, including their breakthrough album † (Cross).His remixes (e.g., Cassius – “Sound of Violence” (DJ Mehdi Remix)) became anthems.
-Solo Work & Signature Sound “Signatune” (2006): A funky, bass-heavy instrumental, often used as his DJ intro.
-“Lucky Boy” (2006): A collaboration with Feadz, blending electro, funk, and hip-hop.
-“Pocket Piano” (2009): A melodic, synth-driven track, later remixed by Boys Noize.DJ Mehdi was a bridge between hip-hop and electronic music, known for his technical skill, creativity, and ability to blend genres.
+DJ Mehdi (Mehdi Favéris-Essadi) fut une figure majeure de la scène électronique française, connu pour ses productions novatrices, ses goûts éclectiques et son rôle dans le rayonnement de la house et du hip-hop français. Membre d'Ed Banger Records, il a travaillé avec Justice, Cassius et Daft Punk. Il est mort en 2011, mais son influence perdure.  
+Il débute comme DJ et producteur hip-hop, avec le 113, Oxmo Puccino et d'autres.  
+Il a produit pour Kanye West, Jay-Z et Nas, faisant le lien entre hip-hop français et américain. Cofondateur d'Ed Banger avec Pedro Winter (Busy P), il a produit et coécrit des titres de Justice, dont l'album † (Cross). Ses remixes (par exemple Cassius, « Sound of Violence ») sont devenus des hymnes.  
+En solo, « Signatune » (2006) est un instrumental funky porté par la basse, souvent utilisé en intro de ses sets.  
+« Lucky Boy » (2006) est une collaboration avec Feadz mêlant electro, funk et hip-hop.  
+« Pocket Piano » (2009) est un titre mélodique à base de synthés, remixé ensuite par Boys Noize.
 
 **Simon**
-Real Name:Simon Pearson
-Profile:aka Simon Pearson, Electronic / House artist, has some releases on for example Future Dreams
+Vrai nom : Simon Pearson.  
+Artiste électronique et house, avec quelques sorties, par exemple chez Future Dreams.
 
 **Acupressure**
-Alex Swift UK Producer, composer, programmer, bassist and keyboardist.
+Alex Swift, producteur, compositeur, programmeur, bassiste et claviériste britannique.
 
 **Ski Oakenfull**
-Dominic "Ski" Oakenfull is an English music producer, keyboard player, and educator. His nickname "Ski" was given by his bandmates in The K-Creative who named him after the dance music artist Adamski. In 2019 Ski interviewed Adamski for a deconstruction video for pointblank Music School
+Dominic « Ski » Oakenfull est un producteur, claviériste et pédagogue anglais. Son surnom « Ski » lui vient des membres de son groupe The K-Creative, d'après l'artiste dance Adamski. En 2019, Ski a interviewé Adamski pour une vidéo d'analyse pour la pointblank Music School.
 
 **Jazzanova**
-German DJ and producer collective in electronic fusion music from Berlin, Hamburg, and Munich.
-Started as a DJ team in 1995 and moved on to production in 1996. In 1998, they founded a collective (a formless group of musicians, producers and DJ's) as well as running and operating a label, both under the name Sonar Kollektiv.
+Collectif allemand de DJ et producteurs de musique électronique fusion, de Berlin, Hambourg et Munich.  
+Formé comme équipe de DJ en 1995, il passe à la production en 1996. En 1998, il fonde un collectif (un groupe informel de musiciens, producteurs et DJ) et dirige un label, tous deux sous le nom Sonar Kollektiv.
 
 </details>
 
-### Percussions expérimentales & rythmes lents/trance – 21 septembre 2025
+## Percussions expérimentales & rythmes lents/trance – 21 septembre 2025
 
 Cet épisode explore les percussions expérimentales et les rythmes lents, propices à la transe, en se concentrant sur des grooves down-tempo autour de 90–130 bpm. Attendez-vous à des atmosphères dub oniriques, du souffle de bande et des rythmes hypnotiques.
+
+[The Concave Side Of The Spoon w/ Jan Astasia // 21.09.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-210925)
 
 <details>
 <summary>Tracklist et notes</summary>
@@ -687,9 +687,11 @@ Cet épisode explore les percussions expérimentales et les rythmes lents, propi
 
 </details>
 
-### Des racines du dub au dub techno avec Raphael – 19 août 2025
+## Des racines du dub au dub techno avec Raphael – 19 août 2025
 
 Un voyage des racines du dub jusqu’aux sons profonds et hypnotiques du dub techno, avec un mix spécial invité par Raphael.
+
+[The Concave Side Of The Spoon w/ Jan Astasia & Raphaël Galano // 19.08.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-raphael-galano-190825?in=thfradio/sets/the-concave-side-of-the-spoon)
 
 <details>
 <summary>Tracklist et notes</summary>
@@ -734,36 +736,7 @@ Un voyage des racines du dub jusqu’aux sons profonds et hypnotiques du dub tec
 
 </details>
 
-### Brazilian drums - June 1st 2025
-
-L'épisode d'aujourd'hui explore la musique brésilienne des années 50 à nos jours, de São Paulo, Rio de Janeiro, Recife, Santa Catarina et de multiples genres allant de la Samba, du Jazz, de la Bossa Nova, du Funk, du Rock, de la MPB (Música popular brasileira) jusqu'aux différents mouvements comme le Manguebeat ou le Clube da Esquina.
-Cameron Worsley me rejoint pour ce voyage passionnant autour des tambours et des percussions.
-
-<details>
-<summary>Tracklist et notes</summary>
-
-| #   | Track Title               | Artist                         |
-| --- | ------------------------- | ------------------------------ |
-| 1   | Infinito                  | Tamba Trio                     |
-| 2   | Corcovado                 | Tamba Trio                     |
-| 3   | Brazil                    | Antônio Carlos Jobim           |
-| 4   | Cidade Vazia              | Milton Banana Trio             |
-| 5   | Flor de Lis               | Milton Banana Trio             |
-| 6   | São Jorge                 | Juçara Marçal e Kiko Dinucci   |
-| 7   | Tudo Que Você Podia Ser   | Milton Nascimento & Lô Borges  |
-| 8   | Adelita                   | Jorge Ben Jor                  |
-| 9   | Ritmo Do Mundo            | Airto Moreira                  |
-| 10  | Rios, Pontes e Overdrives | Chico Science                  |
-| 11  | Maracatu Atômico          | Chico Science & Nação Zumbi    |
-| 12  | Banho de Lua              | Celly Campello                 |
-| 13  | Celebration Suite         | Airto Moreira                  |
-| 14  | Onda                      | Guaxe                          |
-| 15  | Lembranças Que Guardei    | Juçara Marçal Fernando Catatau |
-| 16  | Maracuja                  | Tapioca                        |
-
-</details>
-
-### Tambours africains & rythmes du Congo – 25 juin 2025 (avec Davy)
+## Tambours africains & rythmes du Congo – 25 juin 2025 (avec Davy)
 
 Cet épisode spécial avec Davy est un voyage à travers l’histoire, la géographie et l’influence des tambours africains, en se concentrant sur la région du Congo et sa diaspora musicale.
 
@@ -823,11 +796,44 @@ Cette émission célèbre la richesse rythmique du Congo, son influence à trave
 
 </details>
 
-### Sacred Drums & Percussions - May 4th 2025
+## Percussions brésiliennes - 1er juin 2025
+
+L'épisode d'aujourd'hui explore la musique brésilienne des années 50 à nos jours, de São Paulo, Rio de Janeiro, Recife, Santa Catarina et de multiples genres allant de la Samba, du Jazz, de la Bossa Nova, du Funk, du Rock, de la MPB (Música popular brasileira) jusqu'aux différents mouvements comme le Manguebeat ou le Clube da Esquina.
+Cameron Worsley me rejoint pour ce voyage passionnant autour des tambours et des percussions.
+
+[The Concave Side Of The Spoon w/ Jan Astasia & Cameron Worsley // 01.06.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-cameron-worsley-010625?in=thfradio/sets/the-concave-side-of-the-spoon)
+
+<details>
+<summary>Tracklist et notes</summary>
+
+| #   | Titre               | Artiste                         |
+| --- | ------------------------- | ------------------------------ |
+| 1   | Infinito                  | Tamba Trio                     |
+| 2   | Corcovado                 | Tamba Trio                     |
+| 3   | Brazil                    | Antônio Carlos Jobim           |
+| 4   | Cidade Vazia              | Milton Banana Trio             |
+| 5   | Flor de Lis               | Milton Banana Trio             |
+| 6   | São Jorge                 | Juçara Marçal e Kiko Dinucci   |
+| 7   | Tudo Que Você Podia Ser   | Milton Nascimento & Lô Borges  |
+| 8   | Adelita                   | Jorge Ben Jor                  |
+| 9   | Ritmo Do Mundo            | Airto Moreira                  |
+| 10  | Rios, Pontes e Overdrives | Chico Science                  |
+| 11  | Maracatu Atômico          | Chico Science & Nação Zumbi    |
+| 12  | Banho de Lua              | Celly Campello                 |
+| 13  | Celebration Suite         | Airto Moreira                  |
+| 14  | Onda                      | Guaxe                          |
+| 15  | Lembranças Que Guardei    | Juçara Marçal Fernando Catatau |
+| 16  | Maracuja                  | Tapioca                        |
+
+</details>
+
+## Tambours et percussions sacrés - 4 mai 2025
 
 L'épisode d'aujourd'hui explore les tambours et percussions sacrés de différentes traditions. Nous écouterons des morceaux spirituels et méditatifs avec des artistes comme Gabrielle Roth & The Mirrors, Hearn Gadbois, et d'autres qui mêlent percussions traditionnelles et expressions contemporaines.
 Ils m'inspirent tous par l'énergie de leur musique. Je suis vraiment passionné par la façon dont des rythmes simples peuvent créer ce groove et vous faire danser.
 Voici une courte présentation des artistes présents dans cette sélection.
+
+[The Concave Side Of The Spoon w/ Jan Astasia // 04.05.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-040525?in=thfradio/sets/the-concave-side-of-the-spoon)
 
 <details>
 <summary>Tracklist et notes</summary>
@@ -844,7 +850,7 @@ Voici une courte présentation des artistes présents dans cette sélection.
 
 - Carly Barton est une percussionniste et compositrice contemporaine connue pour son approche méditative du rythme et son exploration des traditions de percussions sacrées de diverses cultures.
 
-| #   | Track Title                          | Artist                           |
+| #   | Titre                          | Artiste                           |
 | --- | ------------------------------------ | -------------------------------- |
 | 1   | Mazarene                             | Hearn Gadbois                    |
 | 2   | Night Whisper                        | Gabrielle Roth & The Mirrors     |
@@ -869,7 +875,7 @@ Voici une courte présentation des artistes présents dans cette sélection.
 
 </details>
 
-### Jazz & Drum&Bass - April 6th 2025
+## Jazz et Drum&Bass - 6 avril 2025
 
 Dans cette résidence, j'explore les rythmes et les percussions de la musique traditionnelle et leur influence sur la musique contemporaine. C'est comme regarder le reflet d'une cuillère et voir notre monde à l'envers, prendre du recul sur la musique que je joue, me menant à une approche différente de la musique.
 
@@ -879,10 +885,12 @@ Nous examinerons d'abord les pionniers du jazz comme Art Blakey, Louie Bellson, 
 
 Dans la seconde partie de l'émission, nous explorerons comment ils ont influencé la Drum and Bass d'Ornette Hawkins, Amon Tobin, Earl Grey, Calibre et bien d'autres.
 
+[The Concave Side Of The Spoon w/ Jan Astasia // 06.04.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-060425?in=thfradio/sets/the-concave-side-of-the-spoon)
+
 <details>
 <summary>Tracklist et notes</summary>
 
-| #   | Track Title                     | Artist                                   |
+| #   | Titre                     | Artiste                                   |
 | --- | ------------------------------- | ---------------------------------------- |
 | 1   | Stoney Street                   | Amon Tobin                               |
 | 2   | Drums in the Rain               | Art Blakey                               |
@@ -922,29 +930,31 @@ Dans la seconde partie de l'émission, nous explorerons comment ils ont influenc
 
 </details>
 
-### Dub & Carnaval - March 9th 2025
+## Dub et musique de carnaval - 9 mars 2025
 
 L'épisode d'aujourd'hui est inspiré par la saison du carnaval et les percussions du Brésil et de la Guadeloupe.
-Nous commencerons par explorer les percussions dans le Dub et la musique expérimentale, puis nous voyagerons dans le monde intéressant de Mulsimgauze, du percussionniste martiniquais Jonaz Joslen, d'un groupe de carnaval « à Po » de Guadeloupe « Klé la », et de Julio « Chocolate » Algendones, un percussionniste péruvien.
+Nous commencerons par explorer les percussions dans le Dub et la musique expérimentale, puis nous voyagerons dans le monde intéressant de Muslimgauze, du percussionniste martiniquais Jonaz Joslen, d'un groupe de carnaval « à Po » de Guadeloupe « Klé la », et de Julio « Chocolate » Algendones, un percussionniste péruvien.
+
+[The Concave Side Of The Spoon w/ Jan Astasia // 09.03.25](https://soundcloud.com/thfradio/the-concave-side-the-spoon-w-jan-astasia-090325?in=thfradio/sets/the-concave-side-of-the-spoon)
 
 <details>
 <summary>Tracklist et notes</summary>
 
-A brief description of the artists played in this mix:
+Courte présentation des artistes joués dans ce mix :
 
-- Steve Reich American composer best known as a pioneer of minimal music in the mid to late 1960s
-- Sub Dub: The pioneering experimental dub duo Sub Dub, were active between 1992-1998 in NYC, produced by Badawi aka Ghost Producer and John Ward, credited as being the catalyst for the so called "illbient" scene, predating Dub Step by over a decade.
-- Woob: is the stage name of Paul Frankland, an English composer, musician and filmmaker who started recording in the early 1990s. Woob's albums combine elements of ambient, downtempo and space music, with samples from field recordings. Frankland has also recorded under the names of Journeyman and Max & Harvey.
-- Adham Shaikh is a composer, record producer and sound designer living near Nelson, British Columbia. The 21st-century rituals of dance and chill-out have drawn Shaikh to explore the trance phenomenon that these different expressions of music create and allow. Over the years, Shaikh has worked with musicians playing musical instruments from India; Bali, Indonesia; Africa; Scandinavia; Turkey; the United States; and Canada.
-- Muslimgauze was the main musical project of Bryn Jones (17 June 1961 – 14 January 1999), a British ethnic electronica and experimental musician who was influenced by conflicts and history in the Muslim world, often with an emphasis on the Israeli–Palestinian conflict. With dozens of albums released under the Muslimgauze name, Jones was prolific, but he never achieved mainstream success. His music has been described by one critic as "among the most startling and unique in the noise underground.
-- Jonaz Joslen: Martinique: sound designer, beatmaker composer and songwriter, also director of documentaries from french caribbean.
-- Klé La: Fervent contributeur de la culture guadeloupéenne, Klé La est ce que l'on appelle un Groupe a Po. Ces groupes à Po sont des groupes faisant partie du carnaval.
-- Nomine Andrew Ferguson (aka Nomine aka Outrage), began his career as a drum & bass DJ in 1995 under the name Rage.
-- Tino Corp. is a record label dedicated to curating unique beats and sounds that are not available from any other source.
-- Jah Wobble is an English bass guitarist and singer. He became known to a wider audience as the original bass player in Public Image Ltd (PiL) in the late 1970s ...
-- Julio "Chocolate" Algendones is one of the essential percussionists in the great tradition of Afro-Peruvian music.
+- Steve Reich : compositeur américain, connu comme l'un des pionniers de la musique minimaliste du milieu à la fin des années 1960.
+- Sub Dub : duo pionnier du dub expérimental, actif à New York de 1992 à 1998, produit par Badawi (alias Ghost Producer) et John Ward. On lui attribue le déclenchement de la scène dite « illbient », plus d'une décennie avant le dubstep.
+- Woob : nom de scène de Paul Frankland, compositeur, musicien et cinéaste anglais qui a commencé à enregistrer au début des années 1990. Ses albums mêlent ambient, downtempo et space music avec des samples d'enregistrements de terrain. Il a aussi enregistré sous les noms Journeyman et Max & Harvey.
+- Adham Shaikh : compositeur, producteur et designer sonore installé près de Nelson, en Colombie-Britannique. Les rituels de danse et de chill-out du XXIe siècle l'ont amené à explorer la transe que ces musiques créent. Il a travaillé avec des musiciens jouant des instruments d'Inde, de Bali, d'Afrique, de Scandinavie, de Turquie, des États-Unis et du Canada.
+- Muslimgauze : principal projet de Bryn Jones (17 juin 1961 – 14 janvier 1999), musicien britannique d'electronica ethnique et expérimentale, influencé par les conflits et l'histoire du monde musulman, en particulier le conflit israélo-palestinien. Prolifique, avec des dizaines d'albums, il n'a jamais connu le succès grand public. Un critique a décrit sa musique comme « parmi les plus saisissantes et singulières de l'underground noise ».
+- Jonaz Joslen (Martinique) : designer sonore, beatmaker, auteur-compositeur et réalisateur de documentaires sur les Caraïbes françaises.
+- Klé La : fervent contributeur de la culture guadeloupéenne, Klé La est ce qu'on appelle un groupe à po, c'est-à-dire un groupe qui fait partie du carnaval.
+- Nomine : Andrew Ferguson (alias Nomine ou Outrage) a commencé sa carrière de DJ drum & bass en 1995 sous le nom Rage.
+- Tino Corp. : label qui réunit des beats et des sons uniques, introuvables ailleurs.
+- Jah Wobble : bassiste et chanteur anglais, connu d'un plus large public comme premier bassiste de Public Image Ltd (PiL) à la fin des années 1970.
+- Julio « Chocolate » Algendones : l'un des percussionnistes essentiels de la grande tradition afro-péruvienne.
 
-| #   | Track Title                         | Artist                                  |
+| #   | Titre                         | Artiste                                  |
 | --- | ----------------------------------- | --------------------------------------- |
 | 1   | A Perfect Shift                     | Cafe DM & Blue Heron                    |
 | 2   | Drumming, Part II                   | Steve Reich                             |
@@ -979,16 +989,18 @@ A brief description of the artists played in this mix:
 
 </details>
 
-### Salsa, Cumbia and Dancehall - February 9th 2025
+## Salsa, cumbia et dancehall - 9 février 2025
 
 Nous commencerons par des artistes de Jakarta et de Nouvelle-Guinée, mais aussi par de la musique issue d'anciennes cérémonies du Ghana.
 Ensuite, nous aborderons les rythmes de la salsa et de la cumbia, avec des percussionnistes de Cuba, de Porto Rico, de Colombie et des États-Unis.
 Enfin, nous nous glisserons dans les rythmes modernes de la musique électronique de Miami, de Zambie et de Paris.
 
+[The Concave Side Of The Spoon w/ Jan Astasia // 09.02.25](https://soundcloud.com/thfradio/the-concave-side-the-spoon-w-jan-astasia-090225?in=thfradio/sets/the-concave-side-of-the-spoon)
+
 <details>
 <summary>Tracklist et notes</summary>
 
-| #   | Track Title                                                            | Artist                                                                                                                                                                       |
+| #   | Titre                                                            | Artiste                                                                                                                                                                       |
 | --- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | :XI                                                                    | Civilistjävel!                                                                                                                                                               |
 | 2   | Zone VI                                                                | Gabrielle Roth & The Mirrors (American Dancer 1985)                                                                                                                          |
@@ -1020,3 +1032,5 @@ Enfin, nous nous glisserons dans les rythmes modernes de la musique électroniqu
 
 </details>
 
+
+[THF Presents: New Residents w/ Jan Astasia // 07.12.2024](https://soundcloud.com/thfradio/thf-presents-new-residents-w-jan-astasia-07122024?in=thfradio/sets/the-concave-side-of-the-spoon)
