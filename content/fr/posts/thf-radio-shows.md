@@ -20,6 +20,100 @@ THF Radio est une communauté radio qui émet depuis l'ancien aéroport Tempelho
 
 Les plus récents en premier.
 
+### Dub, Ambient et Expérimental avec Marius - 13 décembre 2026
+
+https://soundcloud.com/thfradio/the-concave-side-w-marius
+
+Pour cet épisode, nous dérivons entre dub, ambient et musique expérimentale, en explorant l'espace entre sons organiques et expérimentation électronique. Des rythmes hypnotiques de Rhythm & Sound et des paysages atmosphériques de Biosphere et Andrew Pekler aux productions profondes et spacieuses de Bill Laswell et Adrian Sherwood.
+
+Un voyage à travers les échos, les textures et les rythmes, où différents mondes musicaux se rencontrent en douceur.
+
+Tracklist (pas dans le bon ordre) :
+
+**Marius**
+
+- Yason Koahar - Clairvoyance
+- Sly & Robbie, Nils Petter Molvær, Eivind Aarset & Vladislav Delay - Strange Bright Crowd
+- Chain Reaction - Part 1 & 2
+- Secondary Dimensions - Morning on Mars
+- The Natural Noise - Symbolic Symphony
+- Datura - Mystic Dub
+- Rhythm & Sound - Mango Drive
+- Andrew Pekler - Hy Brasil
+- Higher Intelligence Agency & Biosphere - Cannon Hill
+- Artiste inconnu - Alas (non vérifié)
+- Sub Dub - Fruits of Dub
+- Pole - Stadt (probable, non confirmé)
+- Adrian Sherwood - Starship Bahia
+- Bob Marley & The Wailers - Waiting in Vain (Bill Laswell Remix)
+
+**Timothée**
+
+- Andrew Pekler - Nocturne 1
+- Andrew Pekler - Nocturne 2
+- Andrew Pekler - Wait
+- David Morley - Being There
+- David Morley - Biology
+- David Morley - Subterranean
+- Odd Ned - Beam
+- Odd Ned - North on Crambler
+- Yak - Darunia
+- Phil Stroud - Andromeda (non vérifié)
+- Bill Laswell - Beyond the Zero
+- Normal Bias - Independent Garage Chant
+- Artemis - Silver Dawn
+- Hermanos Gutiérrez - Los Ojos del Cóndor
+
+### Slow Jazz et Dub - 20 septembre 2026
+
+https://soundcloud.com/thfradio/the-concave-side-of-the-1
+
+Cet épisode explore le slow Jazz et sa relation avec la musique Dub. Comment l'un et l'autre s'influencent-ils ?
+
+**Pollinate Records**  
+Label indépendant australien dédié à la musique électronique innovante, qui soutient des artistes underground en ambient, techno et musique expérimentale. Fondé par Dashiell, basé à Melbourne.  
+- Air / Drown – Extrait de *Dust In Bloom* (2026)
+
+**Legion of Green Men**  
+Collectif anonyme (actif depuis le début des années 2000) connu pour sa musique électronique dub, ambient et psychédélique aux thèmes mathématiques et spirituels. Leur nom fait référence à l'Homme vert (symbole de la nature et de la renaissance dans le folklore européen). Ils utilisent souvent des « Eternal Opuscules » (sillons fermés) et des visuels marquants.  
+Laraaji (Edward Larry Gordon, né en 1943) est un artiste ambient/new age légendaire (cithare, mbira, piano). Son album de 1980 *Ambient 3: Day of Radiance* (produit par Brian Eno) est une référence de la musique ambient.  
+- Oregano in Dub Minor – Extrait de *The Onrush of Eternity* (2026, avec Laraaji)
+- Ambrosia Rising / Ambrosia – Extrait de *21st Century Ambrosia* (sorti en 12” en 2002, en numérique en 2020)
+- Synaptic Response – Extrait de *Blueprints For Modern Technology Vol. 3* (années 2020)
+- *Spatial Specific Redux* (album complet) – 2026, sillons fermés, dub techno et textures ambient
+
+**Saphileaum**  
+Andro Gogibedashvili (Tbilissi, Géorgie), artiste pluridisciplinaire mêlant new age, cosmic, ambient tribal et downtempo. Inspiré par les mythes géorgiens, les enseignements ésotériques et les civilisations disparues. Il compose aussi sous les noms Marquess Evergreen (méditation) et Farewell Warm Fields (breakbeat/downtempo).  
+- Rapa Nui – Extrait de *Exploring Together* (2024, mulemusiq)
+
+**mulemusiq & Kuniyuki**  
+Mule Musiq a été fondé en 2000 par Toshiya Kawasaki (Tokyo). L'un des labels deep house/ambient les plus respectés du Japon, connu pour une musique électronique minimale, atmosphérique et ouverte sur le monde. Classé parmi les 25 labels les plus importants de 2008 par XLR8R.  
+Kuniyuki est un producteur basé à Tokyo, au style chaleureux et groovy entre house et dub. Actif depuis les années 1990, il est connu pour ses instruments joués en direct et ses textures organiques.  
+- Water Play – Version originale de l'EP *Water Play* (2024)
+- Water Play (Kuniyuki Remix) – Remix sorti en 2024
+
+**Roberto Figus**  
+Producteur sarde qui fait revivre la musique traditionnelle par le dub et la production électronique. Son travail mêle d'anciens chants sardes et du dub techno moderne.  
+- Sardinia Dub – Extrait de *The Dub World* (2026)
+
+**Photay**  
+- Global Wind Trade / Forecast – Extrait de *Windswept* (2024). Forecast est inspiré des tempêtes de vent et porté par des percussions roulantes.
+
+**Dorisburg**  
+- Deep Water Branches – Extrait de *That Who Remembers* (2026)
+
+**Echocord**  
+- vincible Nature EP (2026)
+
+**Comandante**  
+- Churms / 4D VISION 1987 – Extrait de *[COM003] PEDRONIUM - EP1* (2026)
+
+**Coppice Halifax**  
+- Cedar Mast I / Cedar Mast II – Extrait de *Cedar Mast* (2026)
+
+**Om Unit**  
+- Can You Dub It? – Sorti en 2026
+
 ### 1980's RnB, Europop et leur Dub Version
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-80-s-rnb-23-08-26
