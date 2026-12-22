@@ -4,6 +4,7 @@ description: "In 2025, I'm joining THF Radio for a new Residency."
 date: 2025-01-20T11:10:54+01:00
 draft: false
 categories: Music
+newTab: true
 ---
 
 In ‘The Concave Side of the Spoon’ residency, I explore the rhythms and percussion of traditional music and its influence on contemporary music. It's like looking at the reflection of the spoon and seing our world in reverse, taking a step back form the music I play, leading me to a different approach to music.

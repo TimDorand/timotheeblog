@@ -4,6 +4,7 @@ description: "En 2025, je rejoins la radio THF pour une nouvelle résidence"
 date: 2025-01-20T11:10:54+01:00
 draft: false
 categories: Music
+newTab: true
 ---
 
 Je suis Jan Astasia, membre de Radio Sofa, une webradio basée à Paris. Je vous présente ma nouvelle émission sur THF. Je voulais explorer la musique avec des percussions, jouer avec la musique traditionnelle et comment ils influencent la musique électronique d'aujourd'hui.

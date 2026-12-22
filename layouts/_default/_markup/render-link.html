@@ -1,0 +1,2 @@
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if .Page.Params.newTab }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- /* no trailing newline */ -}}

@@ -19,13 +19,13 @@
     <lastmod>2026-01-20T11:10:54+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/categories/"
+                hreflang="fr"
+                href="/fr/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/categories/"
+                hreflang="en"
+                href="/en/categories/"
                 />
   </url><url>
     <loc>/en/posts/</loc>
@@ -175,13 +175,13 @@
     <lastmod>2021-03-16T16:49:27+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/categories/cooking/"
+                hreflang="fr"
+                href="/fr/categories/cooking/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/categories/cooking/"
+                hreflang="en"
+                href="/en/categories/cooking/"
                 />
   </url><url>
     <loc>/en/posts/pain_maison/</loc>
@@ -214,13 +214,13 @@
     <loc>/en/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/tags/"
+                hreflang="en"
+                href="/en/tags/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
+                hreflang="fr"
+                href="/fr/tags/"
                 />
   </url><url>
     <loc>/en/posts/about/</loc>
