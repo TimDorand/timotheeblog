@@ -58,13 +58,13 @@
     <lastmod>2026-01-20T11:10:54+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/"
+                hreflang="fr"
+                href="/fr/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/"
+                hreflang="en"
+                href="/en/"
                 />
   </url><url>
     <loc>/fr/posts/making-impact-as-webradio/</loc>
@@ -171,6 +171,22 @@
                 href="/fr/posts/rs_sofafrica_series/"
                 />
   </url><url>
+    <loc>/fr/categories/cooking/</loc>
+    <lastmod>2021-03-16T16:49:27+01:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="/fr/categories/cooking/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/categories/cooking/"
+                />
+  </url><url>
+    <loc>/fr/posts/cooking_pain_maison/</loc>
+    <lastmod>2021-03-16T16:49:27+01:00</lastmod>
+  </url><url>
     <loc>/fr/archives/</loc>
   </url><url>
     <loc>/archives/</loc>
@@ -178,13 +194,13 @@
     <loc>/fr/authors/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/authors/"
+                hreflang="fr"
+                href="/fr/authors/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="/fr/authors/"
+                hreflang="en"
+                href="/en/authors/"
                 />
   </url><url>
     <loc>/fr/series/</loc>

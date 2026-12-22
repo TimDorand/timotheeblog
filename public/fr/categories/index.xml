@@ -32,5 +32,12 @@
       <guid>/fr/categories/technology/</guid>
       <description></description>
     </item>
+    <item>
+      <title>Cooking</title>
+      <link>/fr/categories/cooking/</link>
+      <pubDate>Tue, 16 Mar 2021 16:49:27 +0100</pubDate><author>hi@timothee.mozmail.com (Timothée Dorand)</author>
+      <guid>/fr/categories/cooking/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>
