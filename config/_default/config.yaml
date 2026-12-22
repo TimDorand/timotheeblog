@@ -54,6 +54,4 @@ taxonomies:
   author: authors
 
 params:
-  author:
-    name: "Timothée Dorand"
-    email: "hi@timothee.mozmail.com"
+  author: "Timothée Dorand"

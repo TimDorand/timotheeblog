@@ -5,6 +5,8 @@ date: 2025-01-20T11:10:54+01:00
 draft: false
 categories: Music
 newTab: true
+ShowToc: true
+TocOpen: true
 ---
 
 Je suis Jan Astasia, membre de Radio Sofa, une webradio basée à Paris. Je vous présente ma nouvelle émission sur THF. Je voulais explorer la musique avec des percussions, jouer avec la musique traditionnelle et comment ils influencent la musique électronique d'aujourd'hui.
@@ -28,6 +30,9 @@ https://soundcloud.com/thfradio/the-concave-side-w-marius
 Pour cet épisode, nous dérivons entre dub, ambient et musique expérimentale, en explorant l'espace entre sons organiques et expérimentation électronique. Des rythmes hypnotiques de Rhythm & Sound et des paysages atmosphériques de Biosphere et Andrew Pekler aux productions profondes et spacieuses de Bill Laswell et Adrian Sherwood.
 
 Un voyage à travers les échos, les textures et les rythmes, où différents mondes musicaux se rencontrent en douceur.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 Tracklist (pas dans le bon ordre) :
 
@@ -65,11 +70,16 @@ Tracklist (pas dans le bon ordre) :
 - Artemis - Silver Dawn
 - Hermanos Gutiérrez - Los Ojos del Cóndor
 
+</details>
+
 ### Slow Jazz et Dub - 20 septembre 2026
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-1
 
 Cet épisode explore le slow Jazz et sa relation avec la musique Dub. Comment l'un et l'autre s'influencent-ils ?
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Pollinate Records**  
 Label indépendant australien dédié à la musique électronique innovante, qui soutient des artistes underground en ambient, techno et musique expérimentale. Fondé par Dashiell, basé à Melbourne.  
@@ -115,11 +125,16 @@ Producteur sarde qui fait revivre la musique traditionnelle par le dub et la pro
 **Om Unit**  
 - Can You Dub It? – Sorti en 2026
 
+</details>
+
 ### 1980's RnB, Europop et leur Dub Version
 
 https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-80-s-rnb-23-08-26
 
 Cet épisode explore l'Europop et le R&B des années 1980, en mettant l'accent sur les versions instrumentales au rythme entraînant. Certaines sont ralenties, d'autres comportent encore quelques passages chantés, d'autres encore ont une touche hip-hop, mais ce sont pour la plupart d'excellentes productions musicales !
+
+<details>
+<summary>Tracklist et notes</summary>
 
 Tracklist:
 - I Am Woman (Hip Hop Radio Mix)  - The Cover Girls
@@ -138,7 +153,7 @@ Tracklist:
 - Ja Guys (dub version of My Jamaican Guy) - Grace Jones
 - Din Daa Daa (Dub Version) - B.Georg Kranz
 
-
+</details>
 
 ### Hip hop & bonus beats from Japan to Brazil - 28 juin 2026
 
@@ -149,6 +164,9 @@ Cet épisode traverse le hip-hop instrumental, les beat tapes, les productions j
 La première partie associe les productions chaleureuses et fondées sur le sampling d’**Amerigo Gazaway** aux morceaux du beatmaker parisien **Hentzup** et du duo de Caroline du Nord **Dirty Art Club**. Les titres d’Amerigo Gazaway sont issus de _Bonus Beats: Vol. 2_, une collection de remixes, versions alternatives, productions réalisées pour des beat battles, idées laissées de côté et autres instrumentaux tirés de ses archives.
 
 Le set entre ensuite dans l’univers de l’influent collectif japonais **Major Force**, avec **Tycoon Tosh & Terminator Troops**, **Kool DJ Red Alert & Major Force Posse**, **DJ Doc Holiday** et **Tiny Panx**, aux côtés de **DJ Honda**. La dernière partie relie les instrumentaux brumeux de **Sweeps** et **MiLKCRATE** au hip-hop brésilien de **Sabotage**, **Negra Li** et **Rappin’ Hood**.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 | #   | Titre                                | Artiste                                                                     |
 | --- | ------------------------------------ | --------------------------------------------------------------------------- |
@@ -203,6 +221,8 @@ Rappeur influent de São Paulo dont l’œuvre reste incontournable dans le hip-
 **Rappin’ Hood**  
 Rappeur brésilien associé à la tradition hip-hop de São Paulo. **Rap O Som da Paz** renforce l’orientation de la fin de l’épisode vers un rap brésilien socialement engagé.
 
+</details>
+
 ### Downtempo Australien – 31 mai 2026
 
 [The Concave Side Of The Spoon w/ Jan Astasia (Australian downtempo)](https://soundcloud.com/thfradio/the-concave-side-australia?in=thfradio/sets/the-concave-side-of-the-spoon)
@@ -214,6 +234,9 @@ Nous débutons avec **Posm**, un projet free-form inspiré de la brousse austral
 Nous plongeons ensuite dans l'underground sydnéen, avec des artistes du label **Mad Habitat Recordings** — dont **Tunnel Dancers**, un duo dont le nom vient d'une soirée DIY organisée dans un tunnel sous l'aéroport de Sydney en 2017 — ainsi que **Greville & The Lonely Voices** et les artistes du label **Moonshoe** : **Angus Mills**, **Sanguine** et **Peach**.
 
 Nous explorons ensuite le downtempo, dub et la fusion deep techno avec **Pugilist** (Alex Dickson de Melbourne, parti de la scène dubstep néo-zélandaise avant d'explorer le dub techno et la jungle) et **Cousin** (Jackson Fester de Sydney, maître des basses fréquences). L'épisode se conclut avec des artistes du monde entier partageant le même esprit : **SoulParlor**, **Azu Tiwaline** (Tunisie), **Kodiak** (Lituanie, Cold Tear Records), **Boris Acket & Kaap** (Amsterdam) et **Forest Drive West**.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 | #   | Titre                                   | Artiste                      |
 | --- | --------------------------------------- | ---------------------------- |
@@ -268,6 +291,8 @@ Duo amstellodamois créant des paysages sonores hantés et cinématographiques.
 
 ---
 
+</details>
+
 ### Musique mauricienne avec Ash – 3 mai 2026
 
 [The Concave Side Of The Spoon w/ Ash (Sega)](https://soundcloud.com/thfradio/the-concave-side-ash-mauritius?in=thfradio/sets/the-concave-side-of-the-spoon)
@@ -277,6 +302,9 @@ Cet épisode, enregistré avec Ash, explore le patrimoine musical de l'île Maur
 Le Séga, ancré dans les rythmes afro-créoles et chanté en créole mauricien, s'est développé comme une musique de fête puisant dans les influences européennes, africaines et indiennes. Le Maloya, originaire de La Réunion, est né dans les communautés malgaches et africaines réduites en esclavage — un style percussif plus lent, traditionnellement associé au rituel, à la résistance et à l'activisme politique. Le Séga traditionnel mauricien est inscrit sur les listes du patrimoine culturel immatériel de l'UNESCO.
 
 Dans les années 1970, des artistes de La Réunion et de l'île Maurice ont commencé à fusionner les styles insulaires avec le rock psychédélique, le funk et la soul. Kaya a célèbrement combiné le Reggae avec le Séga pour créer le Seggae. L'épisode retrace cette évolution depuis le tambour Ravanne traditionnel jusqu'aux artistes contemporains.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Tracklist (extrait)**
 
@@ -357,11 +385,16 @@ _Reklam inn fini_ est un titre Séga moderne devenu viral, utilisant des paroles
 
 ---
 
+</details>
+
 ### Krautrock avec Ryan Balmer - 5 avril 2026
 
 [The Concave Side Of The Spoon w/ Ryan Balmer (Krautrock)](https://soundcloud.com/thfradio/concave-side-krautrock?in=thfradio/sets/the-concave-side-of-the-spoon)
 
 Dans cet épisode, Ryan Balmer (guide à Berlin) et moi explorons les début de la musique Krautrock dans une allemagne d'après-guerre. De l'ambient cosmique, aux kicks "motorik" ryhtmiques et hypnotiques de Neu! on a traversé les époques et découvert les musiques contemporaires qui en ont été influencées.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 Title - Artist name (not the exact order)
 
@@ -386,11 +419,16 @@ Title - Artist name (not the exact order)
 - Metronomic Underground - Stereolab
 - Still Foggy - Minami Deutsch
 
+</details>
+
 ### Musique Honky Tonk, Country et Blues avec Cameron Worsley – 8 février 2026
 
 Dans cet épisode, Cameron Worsley et moi explorons les racines de la musique Country, du Honky Tonk et leur histoire. Nous avons également joué et découvert l'autre facette de cette histoire en écoutant du blues. Embarquez pour ce récit chronologique et brillant, agrémenté de petites anecdotes tout au long du chemin !
 
 [The Concave Side Of The Spoon w/ Jan Astasia & Cameron Worsley // 08.02.26 ](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon)
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Tracklist**
 
@@ -428,11 +466,16 @@ Dans cet épisode, Cameron Worsley et moi explorons les racines de la musique Co
 32. Pay For That Money – The Defibulators
 33. West Texas Wind – Seldom Scene
 
+</details>
+
 ### Avant-Garde Jazz de Chicago au jazz contemporain - 11 janvier 2026
 
 Dans cet épisode, je plonge dans l'univers fascinant du jazz et du jazz d'avant‑garde né à Chicago. Dans ce mouvement, les artistes improvisent et explorent les idées du free jazz. Ce que j'apprécie chez les artistes présentés, c'est l'utilisation de sons électroniques ou de rythmes et techniques de batterie très spécifiques, parfois proches du smooth jazz, très agréables à l'écoute. Dans la dernière partie, je diffuse des sorties jazz et électroniques plus récentes (2025), montrant comment elles ont été influencées par leurs aînés.
 
 [The Concave Side Of The Spoon w/ Jan Astasia // 11.01.26](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-110126?in=thfradio/sets/the-concave-side-of-the-spoon)
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Tracklist**
 
@@ -453,11 +496,16 @@ Dans cet épisode, je plonge dans l'univers fascinant du jazz et du jazz d'avant
 - Cujo - Cat People
 - Keith Jarrett Trio – It Could Happen To You (Live Tokyo '96)
 
+</details>
+
 ### Funk & musique électronique - 15 décembre 2025
 
 Lydon Lewis et moi (Jan Astasia) explorons le funk « traditionnel » et la manière dont la section rythmique a inspiré la musique électronique moderne.
 
 [The Concave Side Of The Spoon w/ Jan Astasia & Lyndon Lewis // 15.12.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-lyndon-lewis-151225?in=thfradio/sets/the-concave-side-of-the-spoon)
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Tracklist (partiel)**
 
@@ -472,19 +520,24 @@ Lydon Lewis et moi (Jan Astasia) explorons le funk « traditionnel » et la mani
 - Dj Medhi & Zdar - Naja
 - Case Woo - Subliminal
 
+</details>
+
 ### Slow House from the early 2000 - November 16st 2025
 
 This episode explores the slow & balearic house music from the early 2000s.
 
 [25_11_16 The Concave Side Of The Spoon w Jan Astasia & Louis Cottin 16.11.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-louis-cottin-161125?in=thfradio/sets/the-concave-side-of-the-spoon)
 
+<details>
+<summary>Tracklist et notes</summary>
+
 **Tracklist**
 
-#### Intro
+**Intro**
 
 - Mr Fingers (Larry Heard) - Can you Feel it
 
-#### Balearic phase, 110bpm
+**Balearic phase, 110bpm**
 
 - Groove Armada - Dusk You & Me
 - Bullitnuts - Because It Does
@@ -494,7 +547,7 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Ski Oakenfull - Fifths (Jazzanova 6 Sickth mix)
 - DJ Mehdi - Busy Being Born
 
-#### Funk inspiration & House music
+**Funk inspiration & House music**
 
 - Everyday people - I Can't Sleep (GGF Don Mix)
 - Nitin Sawhney - Eastern Eyes
@@ -502,13 +555,13 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Swirl People - Call Bert
 - Brett Johnson & Dave Barker - It Was You (Brett's Space Dub)
 
-#### Hip-hop inspiration
+**Hip-hop inspiration**
 
 - 4E (Khan Of Finland) - Don't Fuck With Nails
 - Ian Pooley Feat. Marcos Valle - Sentimento
 - MF DOOM - Saffron (instrumental for Doomsday)
 
-#### Dance groove and disco inspiration - 120bpm
+**Dance groove and disco inspiration - 120bpm**
 
 - Hi Mount & Man-Dee - Impresionante
 - Africanism & DJ Gregory - Block Party
@@ -521,7 +574,7 @@ This episode explores the slow & balearic house music from the early 2000s.
 - Central - Livet
 - Kimara Lovelace - Misery (Lil Louis Extended Club & Harmony Mix)
 
-#### Featured artists
+**Featured artists**
 
 **Phil Asher as Restless Soul and Phlash 3000**
 Phil Asher (British DJ, producer, label owner. Born: 1966 in London, England, UK. Died: 22 January 2021 in Brighton, England, UK (aged 55).) & Luke McCarty are the founding members of the Restless Soul production team, which also incorporates producers Modaji (Laws Of Motion label), Taxi Driver (Estereo label), Dalvin August Jnr. and Roy Marsh.
@@ -584,9 +637,14 @@ Dominic "Ski" Oakenfull is an English music producer, keyboard player, and educa
 German DJ and producer collective in electronic fusion music from Berlin, Hamburg, and Munich.
 Started as a DJ team in 1995 and moved on to production in 1996. In 1998, they founded a collective (a formless group of musicians, producers and DJ's) as well as running and operating a label, both under the name Sonar Kollektiv.
 
+</details>
+
 ### Percussions expérimentales & rythmes lents/trance – 21 septembre 2025
 
 Cet épisode explore les percussions expérimentales et les rythmes lents, propices à la transe, en se concentrant sur des grooves down-tempo autour de 90–130 bpm. Attendez-vous à des atmosphères dub oniriques, du souffle de bande et des rythmes hypnotiques.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Artistes présentés :**
 
@@ -627,9 +685,14 @@ Cet épisode explore les percussions expérimentales et les rythmes lents, propi
 
 ---
 
+</details>
+
 ### Des racines du dub au dub techno avec Raphael – 19 août 2025
 
 Un voyage des racines du dub jusqu’aux sons profonds et hypnotiques du dub techno, avec un mix spécial invité par Raphael.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 **Extraits de la tracklist :**
 
@@ -669,10 +732,15 @@ Un voyage des racines du dub jusqu’aux sons profonds et hypnotiques du dub tec
 - Basic Channel
 - Monolake
 
+</details>
+
 ### Brazilian drums - June 1st 2025
 
 L'épisode d'aujourd'hui explore la musique brésilienne des années 50 à nos jours, de São Paulo, Rio de Janeiro, Recife, Santa Catarina et de multiples genres allant de la Samba, du Jazz, de la Bossa Nova, du Funk, du Rock, de la MPB (Música popular brasileira) jusqu'aux différents mouvements comme le Manguebeat ou le Clube da Esquina.
 Cameron Worsley me rejoint pour ce voyage passionnant autour des tambours et des percussions.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 | #   | Track Title               | Artist                         |
 | --- | ------------------------- | ------------------------------ |
@@ -693,6 +761,8 @@ Cameron Worsley me rejoint pour ce voyage passionnant autour des tambours et des
 | 15  | Lembranças Que Guardei    | Juçara Marçal Fernando Catatau |
 | 16  | Maracuja                  | Tapioca                        |
 
+</details>
+
 ### Tambours africains & rythmes du Congo – 25 juin 2025 (avec Davy)
 
 Cet épisode spécial avec Davy est un voyage à travers l’histoire, la géographie et l’influence des tambours africains, en se concentrant sur la région du Congo et sa diaspora musicale.
@@ -701,7 +771,10 @@ Cette émission célèbre la richesse rythmique du Congo, son influence à trave
 
 [The Concave Side Of The Spoon w/ Jan Astasia & David Mottram // 20.06.25](https://soundcloud.com/thfradio/the-concave-side-of-the-spoon-w-jan-astasia-david-mottram-200625?in=thfradio/sets/the-concave-side-of-the-spoon)
 
-#### Contexte & Histoire
+<details>
+<summary>Tracklist et notes</summary>
+
+**Contexte & Histoire**
 
 - **Géographie :**  
   La région du Congo est partagée entre deux pays : la République Démocratique du Congo (Congo-Kinshasa, ex-Zaïre, colonie belge) et la République du Congo (Congo-Brazzaville, colonie française). Les capitales, Kinshasa et Brazzaville, se font face de part et d’autre du fleuve Congo, ce qui en fait les capitales les plus proches du monde.
@@ -713,7 +786,7 @@ Cette émission célèbre la richesse rythmique du Congo, son influence à trave
   - **Années 1970–90 :** Big bands (Zaïko, Stukas), essor du soukous, et bouleversements politiques.
   - **Époque contemporaine :** Des artistes comme Fally Ipupa et Ferre Gola innovent encore, tandis que soukous, ndombolo et fusions électroniques prospèrent.
 
-#### Influences & Connexions
+**Influences & Connexions**
 
 - **Pan-africain & global :**  
   La musique congolaise a influencé et a été influencée par le Benga (Kenya), la Champeta (Colombie), le funk, le jazz et la musique électronique à travers le monde.
@@ -724,7 +797,7 @@ Cette émission célèbre la richesse rythmique du Congo, son influence à trave
 - **Highlife & Afrobeat :**  
   _Ebo Taylor_ (Ghana) et _Oghene Kologbo_ (Nigeria) montrent la fertilisation croisée entre le highlife ouest-africain, l’afrobeat et la rumba congolaise.
 
-#### Morceaux & artistes présentés
+**Morceaux & artistes présentés**
 
 | #   | Morceau/Artiste                                                  | Notes                                                                                                     |
 | --- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -748,11 +821,16 @@ Cette émission célèbre la richesse rythmique du Congo, son influence à trave
 | 18  | Atamina – Sychophantic Friends                                   | Scène Kologo Power du Ghana, riffs hypnotiques dépouillés                                                 |
 | 19  | African Head Charge – Latin Temperament                          | Ensemble dub psychédélique britannique aux racines africaines                                             |
 
+</details>
+
 ### Sacred Drums & Percussions - May 4th 2025
 
 L'épisode d'aujourd'hui explore les tambours et percussions sacrés de différentes traditions. Nous écouterons des morceaux spirituels et méditatifs avec des artistes comme Gabrielle Roth & The Mirrors, Hearn Gadbois, et d'autres qui mêlent percussions traditionnelles et expressions contemporaines.
 Ils m'inspirent tous par l'énergie de leur musique. Je suis vraiment passionné par la façon dont des rythmes simples peuvent créer ce groove et vous faire danser.
 Voici une courte présentation des artistes présents dans cette sélection.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 - Hearn Gadbois est un maître percussionniste connu pour son travail dans la musique sacrée et méditative. Il est spécialisé dans les percussions du Moyen-Orient et d'Afrique du Nord, intégrant les traditions rythmiques anciennes dans la pratique spirituelle contemporaine.
 
@@ -789,6 +867,8 @@ Voici une courte présentation des artistes présents dans cette sélection.
 | 19  | Soul Makossa (Drums De Makossa)      | Shovell & The Latin Hooligans    |
 | 20  | Dolor                                | Hammond classics                 |
 
+</details>
+
 ### Jazz & Drum&Bass - April 6th 2025
 
 Dans cette résidence, j'explore les rythmes et les percussions de la musique traditionnelle et leur influence sur la musique contemporaine. C'est comme regarder le reflet d'une cuillère et voir notre monde à l'envers, prendre du recul sur la musique que je joue, me menant à une approche différente de la musique.
@@ -798,6 +878,9 @@ Dans l'épisode d'aujourd'hui, nous plongerons dans le jazz et sa section rythmi
 Nous examinerons d'abord les pionniers du jazz comme Art Blakey, Louie Bellson, Gene Krupa, Clifford Brown, Buddie Rich et des jazzmen modernes comme Medeski, Martin et Wood.
 
 Dans la seconde partie de l'émission, nous explorerons comment ils ont influencé la Drum and Bass d'Ornette Hawkins, Amon Tobin, Earl Grey, Calibre et bien d'autres.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 | #   | Track Title                     | Artist                                   |
 | --- | ------------------------------- | ---------------------------------------- |
@@ -837,10 +920,15 @@ Dans la seconde partie de l'émission, nous explorerons comment ils ont influenc
 | 34  | The Number Song                 | DJ Shadow                                |
 | 35  | Is It Us?                       | Soulstatejazz                            |
 
+</details>
+
 ### Dub & Carnaval - March 9th 2025
 
 L'épisode d'aujourd'hui est inspiré par la saison du carnaval et les percussions du Brésil et de la Guadeloupe.
 Nous commencerons par explorer les percussions dans le Dub et la musique expérimentale, puis nous voyagerons dans le monde intéressant de Mulsimgauze, du percussionniste martiniquais Jonaz Joslen, d'un groupe de carnaval « à Po » de Guadeloupe « Klé la », et de Julio « Chocolate » Algendones, un percussionniste péruvien.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 A brief description of the artists played in this mix:
 
@@ -889,11 +977,16 @@ A brief description of the artists played in this mix:
 | 29  | Pondlife                            | Woob                                    |
 | 30  | What's On Your Mind?                | Sine                                    |
 
+</details>
+
 ### Salsa, Cumbia and Dancehall - February 9th 2025
 
 Nous commencerons par des artistes de Jakarta et de Nouvelle-Guinée, mais aussi par de la musique issue d'anciennes cérémonies du Ghana.
 Ensuite, nous aborderons les rythmes de la salsa et de la cumbia, avec des percussionnistes de Cuba, de Porto Rico, de Colombie et des États-Unis.
 Enfin, nous nous glisserons dans les rythmes modernes de la musique électronique de Miami, de Zambie et de Paris.
+
+<details>
+<summary>Tracklist et notes</summary>
 
 | #   | Track Title                                                            | Artist                                                                                                                                                                       |
 | --- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -924,3 +1017,6 @@ Enfin, nous nous glisserons dans les rythmes modernes de la musique électroniqu
 | 25  | Frekm, Pt. 1                                                           | Djrum                                                                                                                                                                        |
 | 26  | Mbui Mbui                                                              | Wagogo (Tanzania)                                                                                                                                                            |
 | 27  | Chalo gwe (Msaigwa)                                                    | Wagogo (Tanzania)                                                                                                                                                            |
+
+</details>
+
